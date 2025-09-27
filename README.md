@@ -69,6 +69,10 @@ $ npm start
 
 5.Explorer.tronscan.org: Tronscan is the official blockchain explorer for the TRON blockchain. It offers detailed information about TRON transactions, accounts, and smart contracts.[Explorer.tronscan.org](https://www.explorer.tronscan.org/)
 
+## 📝 Tutorials / Learning Resources
+
+- [CryptoZombies](https://cryptozombies.io/) - Free interactive Solidity game to learn smart contracts
+
 
 ## 🖋️ Note :
 + This repository started as a README file with a list of resources, as you can imagine with many contributions.
